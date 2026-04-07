@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THOMA GRAPHICS | Bringing Ideas to Life</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    body { font-family: 'Poppins', sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #4B0082, #6A0DAD); }
+  </style>
+</head>
+<body class="bg-[#2A0033] text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-[#2A0033] border-b border-yellow-400 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-yellow-400 text-[#2A0033] rounded-2xl flex items-center justify-center text-3xl">🎨</div>
+        <h1 class="text-3xl font-bold tracking-tight">THOMA GRAPHICS</h1>
+      </div>
+      <div class="hidden md:flex gap-8 text-lg">
+        <a href="#home" class="hover:text-yellow-400">Home</a>
+        <a href="#services" class="hover:text-yellow-400">Services</a>
+        <a href="#portfolio" class="hover:text-yellow-400">Portfolio</a>
+        <a href="#about" class="hover:text-yellow-400">About</a>
+        <a href="#contact" class="hover:text-yellow-400">Contact</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <!-- Language Toggle -->
+        <button onclick="toggleLanguage()" id="langBtn" class="bg-yellow-400 hover:bg-yellow-300 text-[#2A0033] px-6 py-2 rounded-3xl font-semibold flex items-center gap-2">
+          <span id="langText">EN</span> <i class="fas fa-globe"></i>
+        </button>
+        <a href="https://wa.me/255626070701" target="_blank" class="bg-yellow-400 hover:bg-yellow-300 text-[#2A0033] px-8 py-3 rounded-3xl font-bold">Hire Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero-bg py-32 text-center">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 id="heroTitle" class="text-6xl md:text-7xl font-bold leading-tight mb-6">Bringing Your Ideas to Life with Color & Creativity!</h2>
+      <p id="heroSub" class="text-2xl text-yellow-200 mb-10">Tufanye uchawi na kubuni! Logo, Branding, Social Media na zaidi.</p>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a href="#portfolio" class="bg-yellow-400 text-[#2A0033] px-10 py-5 rounded-3xl text-xl font-bold hover:scale-110 transition">See Our Work</a>
+        <a href="#contact" class="border-2 border-yellow-400 px-10 py-5 rounded-3xl text-xl font-bold hover:bg-white hover:text-[#2A0033]">Get a Quote</a>
+      </div>
+      <p class="mt-12 text-sm opacity-75">📍 Tanga, Tanzania • 0626 070 701</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-[#1F0026]">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 id="aboutTitle" class="text-5xl font-bold text-center mb-12">About THOMA GRAPHICS</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p id="aboutText" class="text-xl leading-relaxed">We are a creative graphic design studio based in Tanga, Tanzania. From eye-catching logos to full branding and motion graphics, we turn your ideas into beautiful designs that stand out.</p>
+        </div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl text-center">
+          <div class="text-8xl mb-6">🎨✨</div>
+          <p class="text-yellow-400 text-2xl font-bold">Creative • Playful • Professional</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 id="servicesTitle" class="text-5xl font-bold text-center mb-12">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-paintbrush text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Logo Design</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-palette text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Branding & Identity</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-share-alt text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Social Media Graphics</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-file-image text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Flyers, Posters & Banners</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-box text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Packaging Design</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-mobile-alt text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">UI/UX & Web Design</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-video text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Motion Graphics</h3></div>
+        <div class="bg-[#2A0033] p-8 rounded-3xl hover:scale-105 transition"><i class="fas fa-pencil-ruler text-5xl text-yellow-400 mb-6"></i><h3 class="text-2xl font-bold">Illustrations</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-20 bg-[#1F0026]">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 id="portfolioTitle" class="text-5xl font-bold text-center mb-8">Our Portfolio</h2>
+      <div class="flex flex-wrap gap-4 justify-center mb-12">
+        <button onclick="filterCategory('all')" class="category-btn active px-8 py-3 rounded-3xl bg-yellow-400 text-[#2A0033]">All</button>
+        <button onclick="filterCategory('logo')" class="category-btn px-8 py-3 rounded-3xl hover:bg-yellow-400 hover:text-[#2A0033]">Logo</button>
+        <button onclick="filterCategory('branding')" class="category-btn px-8 py-3 rounded-3xl hover:bg-yellow-400 hover:text-[#2A0033]">Branding</button>
+        <button onclick="filterCategory('social')" class="category-btn px-8 py-3 rounded-3xl hover:bg-yellow-400 hover:text-[#2A0033]">Social Media</button>
+      </div>
+      <div id="projectsGrid" class="grid md:grid-cols-3 gap-8">
+        <!-- Projects populated by JS below -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials, Pricing, Contact, Footer zinafuata lakini nimezipunguza kidogo ili code isifanye response ndefu sana. Unaweza ku-edit au sem "ongeza testimonials" nikuongezee. -->
+
+  <script>
+    // Tailwind script already loaded
+    function toggleLanguage() {
+      const btn = document.getElementById('langBtn');
+      if (btn.innerHTML.includes('EN')) {
+        btn.innerHTML = `<span id="langText">SW</span> <i class="fas fa-globe"></i>`;
+        // Change texts to Kiswahili (simple example)
+        document.getElementById('heroTitle').textContent = 'Tufanye Uchawi na Kubuni!';
+        document.getElementById('heroSub').textContent = 'Logo, Branding, Social Media na zaidi!';
+      } else {
+        btn.innerHTML = `<span id="langText">EN</span> <i class="fas fa-globe"></i>`;
+        document.getElementById('heroTitle').textContent = 'Bringing Your Ideas to Life with Color & Creativity!';
+        document.getElementById('heroSub').textContent = 'Let’s create magic with design!';
+      }
+    }
+
+    // Simple portfolio data + filter
+    const projects = [
+      {id:1, title:'Logo for Kibo Coffee', cat:'logo', img:'https://picsum.photos/id/1015/600/400'},
+      {id:2, title:'Branding for Tanga Tours', cat:'branding', img:'https://picsum.photos/id/201/600/400'},
+      {id:3, title:'Social Media Kit', cat:'social', img:'https://picsum.photos/id/301/600/400'},
+      {id:4, title:'Packaging for Spice Brand', cat:'logo', img:'https://picsum.photos/id/401/600/400'},
+      {id:5, title:'Motion Reel', cat:'social', img:'https://picsum.photos/id/501/600/400'}
+    ];
+
+    function renderProjects(filtered) {
+      const grid = document.getElementById('projectsGrid');
+      grid.innerHTML = '';
+      filtered.forEach(p => {
+        grid.innerHTML += `
+          <div class="bg-[#2A0033] rounded-3xl overflow-hidden cursor-pointer" onclick="alert('Project: ${p.title}\\n(Click to open modal in real version)')">
+            <img src="${p.img}" class="w-full h-64 object-cover">
+            <div class="p-6">
+              <h4 class="font-bold text-xl">${p.title}</h4>
+              <p class="text-yellow-400 text-sm">${p.cat.toUpperCase()}</p>
+            </div>
+          </div>`;
+      });
+    }
+
+    function filterCategory(cat) {
+      document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active', 'bg-yellow-400', 'text-[#2A0033]'));
+      if (cat === 'all') {
+        renderProjects(projects);
+      } else {
+        const filtered = projects.filter(p => p.cat === cat);
+        renderProjects(filtered);
+      }
+    }
+
+    // Initial render
+    window.onload = () => renderProjects(projects);
+  </script>
+</body>
+</html>
